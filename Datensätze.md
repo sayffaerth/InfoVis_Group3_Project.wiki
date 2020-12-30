@@ -29,19 +29,145 @@ Hier befinden sich die Links zu allen (potentiell) verwendeten Datensätzen:
         - "Measure" = Maßnahme
         - Datum im Format yyyy-mm-dd
      - Übersicht der Maßnahmen:
-| leavehome |   |   |   |
-|-----------|---|---|---|
-| dist      |   |   |   |
-| msk       |   |   |   |
-| shppng    |   |   |   |
-| hcut      |   |   |   |
-|           |   |   |   |
-|           |   |   |   |
-|           |   |   |   |
-|           |   |   |   |
-|           |   |   |   |
-|           |   |   |   |
-|           |   |   |   |
-|           |   |   |   |
-|           |   |   |   |
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-0pky">Variable Name</th>
+    <th class="tg-0pky">Full Name</th>
+    <th class="tg-0pky">Explanation</th>
+    <th class="tg-0pky">Categories</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0pky">leavehome</td>
+    <td class="tg-0pky">Leave Home</td>
+    <td class="tg-0pky">Prohibition to leave the apartment without sound reason.</td>
+    <td class="tg-0pky">
+                        ● Fully restricted (=2):There is a restriction in mobility; leaving the apartment is only allowed for sound reasons (e.g., use of medical services, shopping, accompanying persons in need of support) <br> 
+                        ● Partially restricted (=1): It is allowed to leave the apartment without reason but there are restrictions about the location that is chosen <br> 
+                        ● Free (=0):It is allowed to leave the apartment as long as other restrictions (see variables dist, onefriend and morefriend) are followed</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">dist</td>
+    <td class="tg-0pky">Distance</td>
+    <td class="tg-0pky">Minimum distance of 1.5 m to other persons</td>
+    <td class="tg-0pky">
+                        ● Fully restricted (=2): There is an explicit governmental recommendation to keep distance to other people <br>
+                        ● Free (=0): There is no identifiable recommendation <br>
+                        (Note: Codes (0/2) were chosen to reflect the extremes, no intermediate level applicable) </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">msk</td>
+    <td class="tg-0pky">Mask-wearing</td>
+    <td class="tg-0pky">Use of face masks on public transport or within shops is mandatory</td>
+    <td class="tg-0pky"> 
+                        ● Fully restricted (=2): Wearing a face mask is compulsory throughout public space <br>
+                        ● Partially restricted(=1):Wearing face masks on public transport and in shops is compulsory <br>
+                        ● Free (=0):No obligation for face mask usage</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">shppng</td>
+    <td class="tg-0pky">Shopping</td>
+    <td class="tg-0pky">Closure of non-essential shops, such as bookstores, warehouses</td>
+    <td class="tg-0pky"> 
+                        ● Fully restricted (=2): Non-essential shops are closed <br> 
+                        ● Partially restricted (=1):Closures are conditional on the size of the store or business type <br> 
+                        ● Free (=0):No restrictions</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">hcut</td>
+    <td class="tg-0pky">Haircut</td>
+    <td class="tg-0pky">Closure of barbershops, hairdressers and related services in the field of body care (e.g., cosmetics studio, tattoo studio)</td>
+    <td class="tg-0pky">
+                        ● Fully restricted (=2):Shops are closed <br> 
+                        ● Partially restricted (=1):Only some services are allowed or there are strict conditions so that not all services can be applied (i.e. face-related services such as skin care, make-up) <br> 
+                        ● Free (=0): No restrictions</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">ess_shps</td>
+    <td class="tg-0pky">Essential shops</td>
+    <td class="tg-0pky">Closure of “essential shops" such as car and bicycle dealers, building and gardening supplies markets, pharmacies, drugstores, medical supply stores, petrol stations and banks (shops not relevant for nutrition and food)</td>
+    <td class="tg-0pky">
+                        ● Fully restricted (=2): Closed <br> 
+                        ● Partially restricted (=1): Open only to professionals or only partial sectors open <br>
+                        ● Free (=0): Open without restrictions</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">zoo</td>
+    <td class="tg-0pky">Zoo</td>
+    <td class="tg-0pky">Closure of zoos and botanic gardens</td>
+    <td class="tg-0pky">
+                        ● Fully restricted (=2): Closed <br> 
+                        ● Partially restricted (=1): Zoos are obligated to strongly limit the number of visitors per area <br> 
+                        ● Free (=0): Fully open</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">demo</td>
+    <td class="tg-0pky">Political demonstrations</td>
+    <td class="tg-0pky">Prohibition to politically demonstrate in public and public gatherings</td>
+    <td class="tg-0pky">
+                        ● Fully restricted (=2): There is a ban on public assembly <br>
+                        ● Partially restricted (=1):Public assembly is allowed if conditions referring to the number of persons per area are fulfilled or if the duration is limited <br> 
+                        ● Free (=0): No restriction or ban</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">school</td>
+    <td class="tg-0pky">Schools</td>
+    <td class="tg-0pky">Closure of schools (including primary and secondary schools)</td>
+    <td class="tg-0pky">
+                        ● Fully restricted (=2): Schools are closed <br>
+                        ● Partially restricted (=1):Schools are closed but butthere are exceptions for certain classes (i.e., in their final year of graduation) or for members of essential professional groups (e.g. police, fire brigade, hospital, nursing, integration assistance, utilities) <br> 
+                        ● Free (=0): Schools are open</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">church</td>
+    <td class="tg-0pky">Churches</td>
+    <td class="tg-0pky">Closure of churches, mosques, or synagogues</td>
+    <td class="tg-0pky">
+                        ● Fully restricted (=2): Churches a.o. are closed <br> 
+                        ● Partially restricted (=1):There is a limitation of permitted visitors or duration <br>
+                        ● Free (=0):Open without restriction</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">onefriend</td>
+    <td class="tg-0pky">Meeting up one friend</td>
+    <td class="tg-0pky">Prohibition to stay in public space in the company of another person who does not belong to the same household</td>
+    <td class="tg-0pky">
+                        ●Fully restricted (=2): Staying in public with another person is prohibited <br>
+                        ● Free (=0):It is allowed to stay in public with another person (Note: Codes (0/2) were chosen to reflect the extremes, no intermediate level applicable)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">morefriends</td>
+    <td class="tg-0pky">Meeting up more than one friend</td>
+    <td class="tg-0pky">Prohibition to stay in public space in the company of several other persons who do not belong to the samehousehold</td>
+    <td class="tg-0pky">
+                        ● Fully restricted (=2): It is prohibited to meet more than one person in public <br> 
+                        ● Partially restricted (=1): It is allowed to meet more than one friend but there is still a restriction of the number of persons (e.g., below 5) <br> 
+                        ● Free (=0): No restrictions
+
+</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">plygrnd</td>
+    <td class="tg-0pky">Playground</td>
+    <td class="tg-0pky">Prohibition to visit playgrounds</td>
+    <td class="tg-0pky">
+● Fully restricted (=2): It is prohibited to visit playgrounds <br> 
+                        ● Partially restricted (=1): Playgrounds can be visited as long conditions hold (e.g., with regard the number of children per area)<br> 
+                        ● Free (=0): It is allowed with no restrictions to visit playgrounds
+</td>
+  </tr>
+
+  <tr>
+    <td class="tg-0pky">daycare</td>
+    <td class="tg-0pky">daycare</td>
+    <td class="tg-0pky">Closure of kindergarten or daycare</td>
+    <td class="tg-0pky">
+                        ● Fully restricted (=2): Kindergartens are closed <br>
+                        ● Partially restricted (=1):Kindergartens are closed but there are exceptions for members of essential professional groups (e.g. police, fire brigade, hospital, nursing, integration assistance, utilities) <br>
+                        ● Free (=0): Kindergartens are open</td>
+  </tr>
+</tbody>
+</table>
 
