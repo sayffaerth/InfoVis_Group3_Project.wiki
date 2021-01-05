@@ -43,58 +43,65 @@ Farbskala
 > > > * Mögliche, falsche Interpretation von dem/der Betrachter/in im Falle von einer stark abweichenden Darstellung in einer geographischen Karte
 > > * Rot wird mit "Gefahr" antizipiert, weshalb die Farbe zu der Darstellung eines Virus passt
 
-Channels:
-- Farbskala
-    --> Farbskala für Inzidenzwerte der Bundesländer hat eine intrinsische Bedeutung: je dunkler, desto höher ist der Inzidenzwert
-        --> weiterer Faktor für die Nutzung der roten Farbskala in der Graphik der Deutschlandkarte
-    --> Inzidenzwerte (relative Infektionen zur Einwohnerzahl) wird für die Deutschlandkarte gewählt und nicht die kompletten Infektionen, um nicht ungewollt einen "lie factor" zu erzeugen
-        --> in Bundesländern mit höheren Einwohnerzahlen sind die Infektionszahlen (wahrscheinlich) höher und würden somit bei der Einfärbung der Bundesländer zu falschen Impressionen führen
-            --> z.B. kann das Saarland deutlich weniger Gesamtinfektionen als Bayern besitzen, jedoch eine höhere Inzidenz haben
-    --> Lineare Farbänderung der Bundesländer anstatt häufig genutzter Kategorien nach Intervallen
-        --> "Minimale" und "Maximale" Farbe definiert
-        --> Abwägung zwischen:
-            --> Wenige unterschiedliche Farbkategorien für eine einfachere Unterscheidung (Farbkategorien nach Intervallen)
-            --> Möglichkeit, Inzidenzen der Bundesländer akkurater zu vergleichen
-        --> Entscheidung für linare Farbänderung für eine wahrheitsgetreuere Darstellung
-        --> Unterschiedliche Farben bleiben deutlich; zudem kann z.B. zwischen Inzidenzen von 51 und 99 Unterschiede erkannt werden
+### Channels:
 
-"Gute" Visualizierung:
-    - Data-Ink ratio
-        --> Vermeidung von 3D Grafiken
-            --> 3D Grafiken auf 2D Bildschirmen führt oft zu Problemen
-            --> das Nicht-Nutzen von 3D Grafiken veringert die Wahrscheinlichkeit, einen lie-factor > 1 in den Grafiken zu besitzen (3D Grafiken können leichter die Werte "verzerren")
-        --> Für das "Rennen" sind die Produktnamen auf der X-Achse und die Produkticons über den Balken redundant
-            --> Trotzdem haben wir uns für Beides entschieden, da die Icons über den Balken das Prinzip des "Rennen" besser darstellen und der/die Nutzer/in die Icons bei Bedarf mit der Beschriftung besser identifizieren kann
-            --> Bateman: "Mehr kann auch mehr sein" --> Icons auf den Balken macht den Graphen attraktiver, verspielter und lebendiger (Hanrahan)
-    --> Lie-Factor
-        --> keine 3D Grafiken
-        --> Referenzpunkte zeigen
-            --> Deutschlandkarte: Farblegende
-            --> Rennen: 100 % als Referenzlinie zum Vorjahresumsatz
-            --> Infektionszahlen gesamt: 0 Punkt der Infektionen
+Farbskala
+> * Farbskala für Inzidenzwerte der Bundesländer hat eine intrinsische Bedeutung: je dunkler, desto höher ist der Inzidenzwert
+> > * weiterer Faktor für die Nutzung der roten Farbskala in der Graphik der Deutschlandkarte
+> * Inzidenzwerte (relative Infektionen zur Einwohnerzahl) wird für die Deutschlandkarte gewählt und nicht die kompletten Infektionen, um nicht ungewollt einen "lie factor" zu erzeugen
+> > * in Bundesländern mit höheren Einwohnerzahlen sind die Infektionszahlen (wahrscheinlich) höher und würden somit bei der Einfärbung der Bundesländer zu falschen Impressionen führen
+> > > * z.B. kann das Saarland deutlich weniger Gesamtinfektionen als Bayern besitzen, jedoch eine höhere Inzidenz haben
+> * Lineare Farbänderung der Bundesländer anstatt häufig genutzter Kategorien nach Intervallen
+> > * "Minimale" und "Maximale" Farbe definiert
+> > * Abwägung zwischen:
+> > > * Wenige unterschiedliche Farbkategorien für eine einfachere Unterscheidung (Farbkategorien nach Intervallen)
+> > > * Möglichkeit, Inzidenzen der Bundesländer akkurater zu vergleichen
+> > * Entscheidung für linare Farbänderung für eine wahrheitsgetreuere Darstellung
+> > * Unterschiedliche Farben bleiben deutlich; zudem kann z.B. zwischen Inzidenzen von 51 und 99 Unterschiede erkannt werden
+
+### "Gute" Visualisierung:
+
+Data-Ink ratio
+> * Vermeidung von 3D Grafiken
+> > * 3D Grafiken auf 2D Bildschirmen führt oft zu Problemen
+> > * das Nicht-Nutzen von 3D Grafiken verringert die Wahrscheinlichkeit, einen lie-factor > 1 in den Grafiken zu besitzen (3D Grafiken können leichter die Werte "verzerren")
+> * Für das "Rennen" sind die Produktnamen auf der X-Achse und die Produkticons über den Balken redundant
+> > * Trotzdem haben wir uns für Beides entschieden, da die Icons über den Balken das Prinzip des "Rennen" besser darstellen und der/die Nutzer/in die Icons bei Bedarf mit der Beschriftung besser identifizieren kann
+> > * Bateman: "Mehr kann auch mehr sein" --> Icons auf den Balken macht den Graphen attraktiver, verspielter und lebendiger (Hanrahan)
+
+Lie-Factor
+> * keine 3D Grafiken
+> * Referenzpunkte zeigen
+> > * Deutschlandkarte: Farblegende
+> > * Rennen: 100 % als Referenzlinie zum Vorjahresumsatz
+> > * Infektionszahlen gesamt: 0 Punkt der Infektionen
     
-Task Abstraktion:
-    --> Ausgewählte Graphen geben sofort einen Überblick über die zu zeigenden Daten
-    --> Zoom und Filter-Funktionen sind für die Graphen nicht relevant (möglich aber out-of-scope)
-    --> Details-on-demand für die Bundesländer der Deutschlandkarte
+### Task Abstraktion:
 
-    --> Zeit der Daten
-        --> Für alle dargestellten Daten wird ein Zeitstempel auf Tagesbasis gewählt
-            --> Zeitliche Übereinstimmung der Daten aller Graphen um den Vergleich bzw. Zusammenhang erkennbar zu machen
-        --> Für Graphen der Infektionszahlen gesamt sind die Daten kontinuierlich
-            --> Wahl eines Liniendiagramms für die Darstellung
-        --> Für die Deutschlandkarte sind die Daten diskret
-        --> Für das Rennen können die Daten entweder kontinulierlich oder diskret dargestellt werden
-            --> Wahl eines Balkendiagramms (Liniendiagramm wäre auch möglich um die Entwicklung zu zeigen), da dieses das Prinzip des "Rennens" besser darstellt
+Abstraktion der Darstellung
+> * Ausgewählte Graphen geben sofort einen Überblick über die zu zeigenden Daten
+> * Zoom und Filter-Funktionen sind für die Graphen nicht relevant (möglich aber out-of-scope)
+> * Details-on-demand für die Bundesländer der Deutschlandkarte
 
-Interaktion:
-    --> Zoom
-        --> Möglichkeit, Zoom für Deutschlandkarte anzuwenden z.B. um herauszuzoomen um andere europäische Länder zu betrachten oder reinzuzoomen um einzelne Landkreise zu betrachten (Beispiel Map des RKI-Dashboards: https://experience.arcgis.com/experience/478220a4c454480e823b17327b2bf1d4/page/page_1/)
-        --> Für dieses Projekt sind die Inzidenzwerte anderer Länder bzw. auf Landkreisebene out-of-scope
-            --> Zoom-Funktion hätte keinen Nutzen und wird deshalb auch nicht implementiert
-    --> Zeitslider für individuelle Anzeige Infektions- und Umsatzverlaufs
-        --> Darstellung startet mit aktuellem Tag (um den Erwartungen der User zu entsprechen und Verwirrungen zu vermeiden)
-        --> Play Button um die Zeit vom "ersten Tag" an zu starten und den Verlauf bis "heute" sichtbar zu machen
-        --> Möglichkeit für den/die User/in, die Zeit manuell via Drag auszuwählen
+Zeit der Daten
+> * Für alle dargestellten Daten wird ein Zeitstempel auf Tagesbasis gewählt
+> > * Zeitliche Übereinstimmung der Daten aller Graphen um den Vergleich bzw. Zusammenhang erkennbar zu machen
+> * Für Graphen der Infektionszahlen gesamt sind die Daten kontinuierlich
+> > * Wahl eines Liniendiagramms für die Darstellung
+> * Für die Deutschlandkarte sind die Daten diskret
+> * Für das Rennen können die Daten entweder kontinuierlich oder diskret dargestellt werden
+> > * Wahl eines Balkendiagramms (Liniendiagramm wäre auch möglich um die Entwicklung zu zeigen), da dieses das Prinzip des "Rennens" besser darstellt
+
+### Interaktion:
+
+Zoom
+> * Möglichkeit, Zoom für Deutschlandkarte anzuwenden z.B. um herauszuzoomen um andere europäische Länder zu betrachten oder reinzuzoomen um einzelne Landkreise zu betrachten (Beispiel Map des RKI-Dashboards: https://experience.arcgis.com/experience/478220a4c454480e823b17327b2bf1d4/page/page_1/)
+> * Für dieses Projekt sind die Inzidenzwerte anderer Länder bzw. auf Landkreisebene out-of-scope
+> > * Zoom-Funktion hätte keinen Nutzen und wird deshalb auch nicht implementiert
+
+Zeitslider für individuelle Anzeige Infektions- und Umsatzverlaufs
+> * Darstellung startet mit aktuellem Tag (um den Erwartungen der User zu entsprechen und Verwirrungen zu vermeiden)
+> * Play Button um die Zeit vom "ersten Tag" an zu starten und den Verlauf bis "heute" sichtbar zu machen
+> * Möglichkeit für den/die User/in, die Zeit manuell via Drag auszuwählen
 
         
