@@ -2,8 +2,8 @@ Diese Seite dient zur Dokumentation der Inhalte von Vorlesung & Skript von 'Info
 (nur selektierte und für das Projekt wichtige Inhalte werden hier aufgelistet; intuitiv richtig angewandte bzw. nicht relevante Inhalte sind für diese Dokumentation out-of-scope)
 
 Human Visual Perception:
-- 8% der männlichen Bevölkerung haben die Rot-Grün-Schwäche 
-    > --> Vermeidung von rot-grünen Farbkombinationen
+8% der männlichen Bevölkerung haben die Rot-Grün-Schwäche 
+> Vermeidung von rot-grünen Farbkombinationen
 - Präattentive Wahrnehmung: bei steigender Vielzahl an auffallenden Merkmalen werden diese für den/die Betrachter/in weniger deutlich
     > --> Möglicher Map auf die Anzeige der Maßnahmen der Bundesländer in der Deutschlandkarte mittels definierter Icons
     > --> Anzahl an unterschiedlichen Maßnahmen darf nicht zu groß sein, damit diese für den/die Betrachter/in noch gut erkennbar sind
