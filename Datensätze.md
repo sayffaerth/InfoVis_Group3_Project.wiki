@@ -1,4 +1,11 @@
 Hier befinden sich die Links zu allen (potentiell) verwendeten Datensätzen:
+* Gesamtverlauf der Fallzahlen in Deutschland u.a. nach Bundesland vom RKI:
+    - Source: https://npgeo-corona-npgeo-de.hub.arcgis.com/datasets/dd4580c810204019a7b8eb3e0b329dd6_0/
+    - GeoJSON API: https://opendata.arcgis.com/datasets/dd4580c810204019a7b8eb3e0b329dd6_0.geojson
+    - Verfügbare (relevante, non-geo) Felder:
+        - asdf
+        - asdff
+
 * Aktuelle Fallzahlen nach Bundesland vom RKI:
      - Source: https://npgeo-corona-npgeo-de.hub.arcgis.com/datasets/ef4b445a53c1406892257fe63129a8ea_0/
      - GeoJSON API: https://opendata.arcgis.com/datasets/ef4b445a53c1406892257fe63129a8ea_0.geojson
