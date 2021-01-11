@@ -3,9 +3,9 @@ Hier befinden sich die Links zu allen (potentiell) verwendeten Datensätzen:
     - Source: https://npgeo-corona-npgeo-de.hub.arcgis.com/datasets/dd4580c810204019a7b8eb3e0b329dd6_0/
     - GeoJSON API: https://opendata.arcgis.com/datasets/dd4580c810204019a7b8eb3e0b329dd6_0.geojson
     - Zugriff auf einzelne Felder (z.B. TODO) mit: TODO
-    - Verfügbare (relevante, non-geo) Felder:
-        - "IdBundesland": Id des Bundeslands des Falles mit 1=Schleswig-Holstein bis 16=Thüringen
-        - "Bundesland": "Nordrhein-Westfalen",
+    - Verfügbare (relevante, non-geo) Felder (mit Beispielwerten vor Komma):
+        - "IdBundesland": 5, //Id des Bundeslands des Falles mit 1=Schleswig-Holstein bis 16=Thüringen
+        - "Bundesland": "Nordrhein-Westfalen", //
         - "Landkreis": "SK Köln",
         - "Altersgruppe": "A80+",
         - "Geschlecht": "W",
