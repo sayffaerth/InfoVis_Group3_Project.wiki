@@ -2,9 +2,26 @@ Hier befinden sich die Links zu allen (potentiell) verwendeten Datensätzen:
 * Gesamtverlauf der Fallzahlen in Deutschland u.a. nach Bundesland vom RKI:
     - Source: https://npgeo-corona-npgeo-de.hub.arcgis.com/datasets/dd4580c810204019a7b8eb3e0b329dd6_0/
     - GeoJSON API: https://opendata.arcgis.com/datasets/dd4580c810204019a7b8eb3e0b329dd6_0.geojson
+    - Zugriff auf einzelne Felder (z.B. TODO) mit: TODO
     - Verfügbare (relevante, non-geo) Felder:
-        - asdf
-        - asdff
+        - "IdBundesland": Id des Bundeslands des Falles mit 1=Schleswig-Holstein bis 16=Thüringen
+        - "Bundesland": "Nordrhein-Westfalen",
+        - "Landkreis": "SK Köln",
+        - "Altersgruppe": "A80+",
+        - "Geschlecht": "W",
+        - "AnzahlFall": 1,
+        - "AnzahlTodesfall": 0,
+        - "ObjectId": 182033,
+        - "Meldedatum": 1577923200000,
+        - "IdLandkreis": "05315",
+        - "Datenstand": "11.01.2021, 00:00 Uhr",
+        - "NeuerFall": 0,
+        - "NeuerTodesfall": -9,
+        - "Refdatum": 1577923200000,
+        - "NeuGenesen": 0,
+        - "AnzahlGenesen": 1,
+        - "IstErkrankungsbeginn": 0,
+        - "Altersgruppe2": "Nicht übermittelt"
 
 * Aktuelle Fallzahlen nach Bundesland vom RKI:
      - Source: https://npgeo-corona-npgeo-de.hub.arcgis.com/datasets/ef4b445a53c1406892257fe63129a8ea_0/
