@@ -42,6 +42,7 @@ Farbskala
 > > * Darstellungsweise wurde durch Medien schon geprägt
 > > > * Mögliche, falsche Interpretation von dem/der Betrachter/in im Falle von einer stark abweichenden Darstellung in einer geographischen Karte
 > > * Rot wird mit "Gefahr" antizipiert, weshalb die Farbe zu der Darstellung eines Virus passt
+
 Update 5. Milestone:
 > * Erweiterung der Farbskala von 200 auf 400 und entsprechende Erweiterung des dargestellten Farbspektrums
 > > * Kombination von Helligkeit und Farbe: Weiß-Gelb-Rot-Violett-Schwarz (Anlehnung an Farbwahl des RKI)
