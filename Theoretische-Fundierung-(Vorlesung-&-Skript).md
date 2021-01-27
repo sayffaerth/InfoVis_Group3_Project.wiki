@@ -42,12 +42,17 @@ Farbskala
 > > * Darstellungsweise wurde durch Medien schon geprägt
 > > > * Mögliche, falsche Interpretation von dem/der Betrachter/in im Falle von einer stark abweichenden Darstellung in einer geographischen Karte
 > > * Rot wird mit "Gefahr" antizipiert, weshalb die Farbe zu der Darstellung eines Virus passt
+Update 5. Milestone:
+> * Erweiterung der Farbskala von 200 auf 400 und entsprechende Erweiterung des dargestellten Farbspektrums
+> > * Kombination von Helligkeit und Farbe: Weiß-Gelb-Rot-Violett-Schwarz (Anlehnung an Farbwahl des RKI)
+> > > * Unterschiede durch Inzidenzwerte sind besser erkennbar
+> > > * Color-Blindness wird somit adressiert, da der Kontrast in Helligkeit auch ohne Farbe erkennbar ist
 
 ### Channels:
 
 Farbskala
 > * Farbskala für Inzidenzwerte der Bundesländer hat eine intrinsische Bedeutung: je dunkler, desto höher ist der Inzidenzwert
-> > * weiterer Faktor für die Nutzung der roten Farbskala in der Graphik der Deutschlandkarte
+> > * weiterer Faktor für die Nutzung der gewählten Farbskala in der Graphik der Deutschlandkarte
 > * Inzidenzwerte (relative Infektionen zur Einwohnerzahl) wird für die Deutschlandkarte gewählt und nicht die kompletten Infektionen, um nicht ungewollt einen "lie factor" zu erzeugen
 > > * in Bundesländern mit höheren Einwohnerzahlen sind die Infektionszahlen (wahrscheinlich) höher und würden somit bei der Einfärbung der Bundesländer zu falschen Impressionen führen
 > > > * z.B. kann das Saarland deutlich weniger Gesamtinfektionen als Bayern besitzen, jedoch eine höhere Inzidenz haben
