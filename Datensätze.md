@@ -8,24 +8,27 @@ Hier befinden sich die Links zu allen aktuell (und früher) verwendeten Datensä
 * Source: https://npgeo-corona-npgeo-de.hub.arcgis.com/datasets/dd4580c810204019a7b8eb3e0b329dd6_0/
 * GeoJSON API: https://opendata.arcgis.com/datasets/dd4580c810204019a7b8eb3e0b329dd6_0.geojson
 * Verfügbare (relevante, non-geo) Felder (mit Beispielwerten):
-     - "IdBundesland": 5, //Id des Bundeslands des Falles mit 1=Schleswig-Holstein bis 16=Thüringen
-     - "Bundesland": "Nordrhein-Westfalen", //Name des Bundeslandes
-     - "IdLandkreis": "05315", //Id des Landkreises des Falles in der üblichen Kodierung 1001 bis 16077=LK Altenburger Land
-     - "Landkreis": "SK Köln", //Name des Landkreises
-     - "Altersgruppe": "A80+", //Altersgruppe des Falles aus den 6 Gruppen 0-4, 5-14, 15-34, 35-59, 60-79, 80+ sowie unbekannt
-     - "Altersgruppe2": "Nicht übermittelt", //Altersgruppe des Falles aus 5-Jahresgruppen 0-4, 5-9, 10-14, ..., 75-79, 80+ sowie unbekannt
-     - "Geschlecht": "W", //Geschlecht des Falles M=männlich, W=weiblich und unbekannt
-     - "AnzahlFall": 1, //Anzahl der Fälle in der entsprechenden Gruppe
-     - "AnzahlTodesfall": 0, //Anzahl der Todesfälle in der entsprechenden Gruppe
-     - "ObjectId": 182033, //Index?
-     - "Meldedatum": 1577923200000, //Datum, wann der Fall dem Gesundheitsamt bekannt geworden ist
-     - "Datenstand": "11.01.2021, 00:00 Uhr", 
-     - "NeuerFall": 0,
-     - "NeuerTodesfall": -9,
-     - "Refdatum": 1577923200000,
-     - "NeuGenesen": 0,
-     - "AnzahlGenesen": 1,
-     - "IstErkrankungsbeginn": 0 
+
+| Feld | Beispielwert | Kommentar |
+|------|--------------|-----------|
+| "IdBundesland" | 5 | Id des Bundeslands des Falles mit 1=Schleswig-Holstein bis 16=Thüringen |
+| "Bundesland" | "Nordrhein-Westfalen" | Name des Bundeslandes |
+| "IdLandkreis" | "05315" | Id des Landkreises des Falles in der üblichen Kodierung 1001 bis 16077=LK Altenburger Land |
+| "Landkreis" | "SK Köln" | Name des Landkreises |
+| "Altersgruppe" | "A80+" | Altersgruppe des Falles aus den 6 Gruppen 0-4, 5-14, 15-34, 35-59, 60-79, 80+ sowie unbekannt |
+| "Altersgruppe2" | "Nicht übermittelt" | Altersgruppe des Falles aus 5-Jahresgruppen 0-4, 5-9, 10-14, ..., 75-79, 80+ sowie unbekannt |
+| "Geschlecht" | "W" | Geschlecht des Falles M=männlich, W=weiblich und unbekannt |
+| "AnzahlFall" | 1 | Anzahl der Fälle in der entsprechenden Gruppe |
+| "AnzahlTodesfall" | 0 | Anzahl der Todesfälle in der entsprechenden Gruppe |
+| "ObjectId" | 182033 | Index? |
+| "Meldedatum" | 1577923200000 | Datum, wann der Fall dem Gesundheitsamt bekannt geworden ist |
+| "Datenstand" | "11.01.2021, 00:00 Uhr" | |
+| "NeuerFall" | 0 |  |
+| "NeuerTodesfall" | -9 | |
+| "Refdatum" | 1577923200000 | |
+| "NeuGenesen" | 0 | |
+| "AnzahlGenesen" | 1 | |
+| "IstErkrankungsbeginn" | 0 | | 
 
 ***
 
