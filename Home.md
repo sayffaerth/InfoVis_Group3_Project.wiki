@@ -1,4 +1,4 @@
-Welcome to the wiki for our InfoVis Group Project!
+**Welcome to the wiki for our InfoVis Group Project!**
 
 This project was created within the course "[Informationsvisualisierung](https://www.medien.ifi.lmu.de/lehre/ws2021/iv/)" at LMU Munich during the winter semester of 2020 / 2021. The task goals are creating a thoughtfully designed data visualization for topics regarding the CoViD-19 pandemic.
 
@@ -13,5 +13,8 @@ The project results, which can be seen at [here](https://sayffaerth.github.io/In
 * Information boxes for the explanations of site elements
 * Ability to select specific dates or play a day-by-day animation
 
-Preview:
+For a deeper dive into specific topic please navigate this wiki with the entry list to the right.
+
+**Website Preview:**
 ![A preview image of the finished project website](https://raw.githubusercontent.com/sayffaerth/InfoVis_Group3_Project/main/ressources_GithubWiki/website-preview.png)
+A live website view can be found [here](https://sayffaerth.github.io/InfoVis_Group3_Project/).
