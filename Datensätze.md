@@ -20,15 +20,17 @@ Hier befinden sich die Links zu allen aktuell (und früher) verwendeten Datensä
 | "Geschlecht" | "W" | Geschlecht des Falles M=männlich, W=weiblich und unbekannt |
 | "AnzahlFall" | 1 | Anzahl der Fälle in der entsprechenden Gruppe |
 | "AnzahlTodesfall" | 0 | Anzahl der Todesfälle in der entsprechenden Gruppe |
-| "ObjectId" | 182033 | Index? |
+| "ObjectId" | 182033 | Index |
 | "Meldedatum" | 1577923200000 | Datum, wann der Fall dem Gesundheitsamt bekannt geworden ist |
-| "Datenstand" | "11.01.2021, 00:00 Uhr" | |
-| "NeuerFall" | 0 |  |
-| "NeuerTodesfall" | -9 | |
-| "Refdatum" | 1577923200000 | |
-| "NeuGenesen" | 0 | |
-| "AnzahlGenesen" | 1 | |
-| "IstErkrankungsbeginn" | 0 | | 
+| "Datenstand" | "11.01.2021, 00:00 Uhr" | Datum, wann der Datensatz zuletzt aktualisiert worden ist |
+| "NeuerFall" | 0 | Variable, die zeigt in welcher RKI-Publikation der Fall enthalten ist |
+| "NeuerTodesfall" | -9 | Variable, die zeigt in welcher RKI-Publikation der Todesfall enthalten ist |
+| "Refdatum" | 1577923200000 | Erkrankungsdatum bzw. wenn das nicht bekannt ist, das Meldedatum |
+| "NeuGenesen" | 0 | Variable, die zeigt in welcher RKI-Publikation die Genesung enthalten ist |
+| "AnzahlGenesen" | 1 | Anzahl der Genesenen in der entsprechenden Gruppe |
+| "IstErkrankungsbeginn" | 0 | 1, wenn das Refdatum der Erkrankungsbeginn ist, 0 sonst |
+
+* Refdatum und Meldedatum sind im RKI JSON File direkt von der Website in einem uns unbekannten Format (siehe obige Beispielwerte). Wir konnten dies lösen indem wir die CSV Variante gewählt und dann in JSON konvertiert haben.
 
 ***
 
