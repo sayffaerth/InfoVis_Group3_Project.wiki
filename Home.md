@@ -16,5 +16,5 @@ The project results, which can be seen at [here](https://sayffaerth.github.io/In
 For a deeper dive (in German) into specific topic please navigate this wiki with the entry list to the right.
 
 **Website Preview:**
-![A preview image of the finished project website](https://github.com/sayffaerth/InfoVis_Group3_Project/blob/main/ressources_GithubWiki/website_final_design.png)
+![A preview image of the finished project website](https://raw.githubusercontent.com/sayffaerth/InfoVis_Group3_Project/main/ressources_GithubWiki/website-preview-finalversion.png)
 A live website view can be found [here](https://sayffaerth.github.io/InfoVis_Group3_Project/).
